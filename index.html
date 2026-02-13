@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Querés ser mi Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <button id="soundBtn">🔊 Activar sonido</button>
+
+    <div class="container">
+        <h1 id="message">Hola amorcito</h1>
+        <div id="buttons">
+            <button id="nextBtn">Apretar aqui</button>
+        </div>
+    </div>
+
+    <video autoplay muted loop id="bgVideo">
+        <source src="totoro.mp4" type="video/mp4">
+    </video>
+
+    <audio id="bgMusic" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
